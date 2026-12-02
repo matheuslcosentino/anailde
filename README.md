@@ -35,7 +35,7 @@ O botão "Respire comigo" no topo é um exercício de 1 minuto (4 s inspirando, 
 
 1. **Endereço do atendimento presencial:** não aparece no Instagram. Hoje o site diz para combinar pelo WhatsApp. Se houver endereço, dá para incluir com mapa.
 2. **Valores e horários:** não aparecem no Instagram. O FAQ manda perguntar pelo WhatsApp.
-3. **Domínio:** troque `https://SEU-DOMINIO.com.br` pelo domínio real em `index.html`, `robots.txt` e `sitemap.xml`. No `index.html`, descomente também `canonical` e `og:url`. Sem domínio real, o WhatsApp não mostra a imagem de prévia.
+3. **Domínio atual:** `https://anailde.vercel.app`. Se mudar, troque em `index.html` (meta tags e JSON-LD), `robots.txt` e `sitemap.xml`. A imagem de prévia do WhatsApp (`assets/img/og-image.jpg`) usa esse endereço.
 
 ## Cuidados
 
